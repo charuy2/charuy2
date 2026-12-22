@@ -1,14 +1,15 @@
 ## Hi there, I'm Charu!👋
 
-I'm currently pursuing my Bachelor's in Computer Science at the University of Texas at Dallas, with a passion for full-stack software development, machine learning, AI systems, and cybersecurity. My career aspirations center on harnessing these technologies to create meaningful innovations that enhance everyday life.
+I'm currently working as a software engineer at JPMorganChase while pursuing my Master's in Computer Science at the University of Texas at Austin, with a passion for full-stack software development and AI systems. My career aspirations center on harnessing these technologies to create meaningful innovations that enhance everyday life.
 
 I'm always looking for new challenges and opportunities to collaborate on impactful projects, and I thrive in environments that encourage creativity and problem-solving. My long-term goal is to continue pushing boundaries in software engineering, contribute to diverse and inclusive tech spaces, and bring about meaningful change in the industry.
 
 ## Tech Stack🛠️
-- Languages: Java, Python, SQL, JavaScript, MIPS Assembly Language, TypeScript, HTML, CSS, C++, Dart
-- Frameworks: SpringBoot, Angular, Flutter, Scrum
-- Tools and Technologies: Visual Studios Code, IntelliJ, Express, Postman, MongoDB, Jenkins, Openshift, Node.js, React, Unity, NoSQL, MySQL, PostgreSQL, Git, Jira, SoapUI, Sonarqube, Jupyter Notebook, REST APIs, Agile
-
+- Languages & Frameworks: Java, Spring Boot, Python, SQL, JavaScript, React, HTML, CSS
+- Cloud & Infrastructure: AWS (ECS, CloudWatch, Aurora, Lambda, KMS), Terraform
+- Data & Messaging: PostgreSQL, Amazon Aurora, Kafka, Liquibase
+- Developer Tools: Git, Jenkins, Spinnaker, Splunk, JUnit, Mockito, Swagger, Postman, Jira, Confluence
+- Certification: AWS Certified Cloud Practitioner
 
 ## Let's Connect!🌐
 
